@@ -1,0 +1,19 @@
+#setting {
+  font-size: 14px;
+}
+
+#setting .block {
+  display: inline-block;
+  margin-right: 20px;
+  vertical-align: top;
+}
+
+#setting .block-title {
+  font-weight: bold; /* жирный шрифт для заголовка */
+}
+
+#animateBtn, #clearBtn {
+  display: inline-block; 
+  margin-right: 5px;     
+}
+
